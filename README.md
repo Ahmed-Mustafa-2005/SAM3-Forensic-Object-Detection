@@ -36,6 +36,45 @@ set.
 See [`docs/methodology.md`](docs/methodology.md) for a fuller write-up of the
 approach, prompt design, and known limitations.
 
+## Example results
+
+Representative annotated detections produced by the SAM 3 workflow:
+
+<p align="center">
+  <img src="images/results/5.jpeg" alt="SAM 3 forensic object detection result 5" width="80%">
+</p>
+
+<p align="center"><em>Example 5 — detected objects and segmentation masks</em></p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/results/1.jpeg" alt="Detection result 1" width="95%"><br>
+      <em>Result 1</em>
+    </td>
+    <td align="center" width="50%">
+      <img src="images/results/2.jpeg" alt="Detection result 2" width="95%"><br>
+      <em>Result 2</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/results/3.jpeg" alt="Detection result 3" width="95%"><br>
+      <em>Result 3</em>
+    </td>
+    <td align="center" width="50%">
+      <img src="images/results/4.jpeg" alt="Detection result 4" width="95%"><br>
+      <em>Result 4</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="images/results/6.jpeg" alt="Detection result 6" width="80%"><br>
+      <em>Result 6</em>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## Repository structure
